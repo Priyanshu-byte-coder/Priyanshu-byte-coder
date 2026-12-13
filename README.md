@@ -40,6 +40,14 @@
 
 </div>
 
+### hall of fame
+
+<div align="center">
+
+[![DevTrack Hall of Fame](https://devtrack.live/api/badge/hall-of-fame?user=Priyanshu-byte-coder)](https://devtrack.live/u/priyanshu-byte-coder?utm_source=github&utm_medium=readme&utm_campaign=hall-of-fame)
+
+</div>
+
 <br/>
 
 <div align="center">
